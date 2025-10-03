@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>student registration form</title>
+</head>
+<body>
+    <a href="examination.html">examination.html</a>
+    <a href="marksheet.html">marksheet.html</a>
+    <a href="student.html">student.html</a>
+    <center><h2>Student Registration Form</h2></center>
+    <form>
+        <label>FIRST NAME <input type="text" name="fname" maxlength="30">(max 30 characters)</label>
+        <br>
+     <label>LAST NAME <input type="text" name="lname" maxlength="30">(max 30 characters)</label><br>
+    <label>DATE OF BIRTH </label>
+     <select name="day">
+            <option>Day:</option>
+            <!-- Days 1–31 -->
+            <script>
+                for(let i=1; i<=31; i++) {
+                    document.write("<option>"+i+"</option>");
+                }
+            </script>
+        </select>
+         <select name="month">
+            <option>Month:</option>
+            <option>Jan</option><option>Feb</option><option>Mar</option>
+            <option>Apr</option><option>May</option><option>Jun</option>
+            <option>Jul</option><option>Aug</option><option>Sep</option>
+            <option>Oct</option><option>Nov</option><option>Dec</option>
+        </select>
+        <select name="year">
+            <option>Year:</option>
+            <script>
+                for(let i=1950; i<=2025; i++) {
+                    document.write("<option>"+i+"</option>");
+                }
+            </script>
+        </select>
+        <br>
+        <label>EMAIL ID <input type="email" name="email"></label><br>
+        <label>MOBILE NUMBER <input type="number" name="contact" maxlength="11">(11 digit number)</label>
+        <br>
+        <label>GENDER</label>
+        <label><input type="radio" name="gender" value="male">male</label>
+        <label><input type="radio" name="gender" value="female">female</label><br>
+ <label>ADDRESS</label>
+        <textarea name="address" rows="4" cols="40"></textarea>
+        <br>
+        <label>CITY <input type="text" name="city" maxlength="30">(max 30 characters)</label>
+        <br>
+        <label>PIN CODE <input type="number" name="pin" maxlength="6">(6 digit number)</label>
+        <br>
+        <label>STATE <input type="text" name="state" maxlength="30">(max 30 characters)</label>
+        <br>
+        <label for="country">Country:</label>
+<input type="text" id="country" name="country" value="Pakistan">
+<br>
+    <!-- Hobbies -->
+        <label>HOBBIES</label>
+        <input type="checkbox" name="hobby" value="Drawing"> Drawing
+        <input type="checkbox" name="hobby" value="Singing"> Singing
+        <input type="checkbox" name="hobby" value="Dancing"> Dancing
+        <input type="checkbox" name="hobby" value="Sketching"> Sketching
+        <input type="checkbox" name="hobby" value="Other"> Others:
+        <input type="text" name="other_hobby" id="hobby" value=" write hobbies">
+        <br><br>
+        <label>Qaulification</label>
+        <table border="1">
+            <tr>
+                <th>Sno.</th>
+                <th>Examination</th>
+                <th>Board</th>
+                <th>percentage</th>
+                <th>year of passing</th>
+            </tr>
+            <tr>
+                <td>1</td>
+                <td>Class X</td>
+                <td><input type="text" name="board 1" maxlength="10"></td>
+                <td><input type="text" name="percentage2 " maxlength="2"></td>
+                <td><input type="text" name="passing 1"></td>
+            </tr>
+             <tr>
+                <td>2</td>
+                <td>Class XII</td>
+                <td><input type="text" name="board 2" maxlength="10"></td>
+                <td><input type="text" name="percentage2"  maxlength="2"></td>
+                <td><input type="text" name="passing 2"></td>
+            </tr>
+             <tr>
+                <td>3</td>
+                <td>Graduation</td>
+                <td><input type="text" name="board 3" maxlength="10"></td>
+                <td><input type="text" name="percentage3" maxlength="2"></td>
+                <td><input type="text" name="passing 3"></td>
+            </tr>
+             <tr>
+                <td>3</td>
+                <td>Master</td>
+                <td><input type="text" name="board 4" maxlength="10"></td>
+                <td><input type="text" name="percentage4" maxlength="2"></td>
+                <td><input type="text" name="passing 4"></td>
+            </tr>
+        </table>
+        <label>COURSE</label><br>
+        <label>APPLIED FOR </label>
+        <label><input type="radio" name="course" value="bca">BCA</label>
+        <label><input type="radio" name="course" value="b.com">BCOM</label>
+        <label><input type="radio" name="course" value="b.sc">B.SC</label>
+        <label><input type="radio" name="course" value="b.a"><B class="A">B.A</B></label>
+        <br>
+        <button type="reset">Reset</button>
+        <button type="submit">Submit</button>
+    
+    </form>
+</body>
+</html>
